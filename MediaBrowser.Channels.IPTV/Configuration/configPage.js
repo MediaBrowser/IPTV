@@ -91,6 +91,7 @@
                 buttonCommands: ['delete'],
                 image: false,
                 fields: ['Name'],
+                draggable: false,
                 textLinks: false,
                 playQueueIndicator: false,
                 commandActions: {
